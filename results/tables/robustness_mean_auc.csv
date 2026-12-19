@@ -1,0 +1,7 @@
+,Mean_monthly_AUC
+Boosting | M1_Market,0.5893812286693056
+Logistic_rank | M1_Market,0.5957247443412585
+Boosting | M2_Fundamentals,0.5999979868637433
+Logistic_rank | M2_Fundamentals,0.6012123384604834
+Boosting | M3_Contradictions,0.5992368880658967
+Logistic_rank | M3_Contradictions,0.6018496332917201
