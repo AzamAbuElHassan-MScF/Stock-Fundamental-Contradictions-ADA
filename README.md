@@ -49,6 +49,8 @@ All data come from **WRDS** (Wharton Research Data Services), accessed through t
 
 The raw files used for this project were downloaded from the **WRDS web interface** (query forms, CSV export), using the tables, variables, periods and filters listed below. Save them in `data/raw/` under the file names shown.
 
+Compustat can be saved as `compustat_quarterly.csv`. The first cells of `01_data_quality` then convert it once to `compustat_quarterly.parquet`, the format read by the notebooks (with `gvkey` kept as text). The CRSP and CCM files are used as CSV directly.
+
 The same extraction is also available as code. `notebooks/00_get_data.ipynb` connects to WRDS with the `wrds` Python package and writes the four files to `data/raw/`.
 
 | File (`data/raw/`) | Source | Content |
