@@ -1,0 +1,15 @@
+\begin{table}[htbp]
+\centering
+\caption{Mean within-month AUC on the test sample (2021--2025).}
+\label{tab:main_results}
+\begin{tabular}{lccc}
+\toprule
+Algorithm & M1 & M2 & M3 \\
+\midrule
+Logit (raw) & 0.64573 & 0.65029 & 0.64925 \\
+Logit (ranks) & 0.64857 & 0.65325 & 0.65335 \\
+Logit (ranks + non-linear) & -- & 0.65214 & 0.65194 \\
+Gradient boosting & 0.64608 & 0.65238 & 0.65283 \\
+\bottomrule
+\end{tabular}
+\end{table}

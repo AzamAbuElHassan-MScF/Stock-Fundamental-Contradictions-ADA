@@ -160,15 +160,15 @@ Running times measured with each notebook executed from top to bottom in a fresh
 
 ## Figures and tables in the paper
 
-Every figure and table in the paper is produced by code in this repository. `05_evaluation` computes the results and saves them as CSV. `06_figures_tables` turns them into the figures (PDF/PNG) and the LaTeX tables (`table1`–`table5*.tex`).
+Every figure and table in the paper is produced by code in this repository. `05_evaluation` computes the results and saves them as CSV. `06_figures_tables` turns them into the figures (PDF/PNG) and the LaTeX tables (`tab_*.tex`).
 
 | Output | File | Content |
 |---|---|---|
-| Table 1 | `results/tables/table1_mean_auc.tex` | Mean within-month AUC of every specification |
-| Table 2 | `results/tables/table2_incremental_auc.tex` | Incremental AUC, block bootstrap |
-| Table 3 | `results/tables/table3_by_group.tex` | Contradictions by size and turnover |
-| Table 4 | `results/tables/table4_robustness.tex` | Robustness sample (no microcaps, no utilities) |
-| Table 5 | `results/tables/table5_portfolios.tex` | Top-decile portfolio performance |
+| Table | `results/tables/tab_auc.tex` | Mean within-month AUC of every specification |
+| Table | `results/tables/tab_incremental.tex` | Incremental AUC, block bootstrap |
+| Table | `results/tables/tab_robust_auc.tex` | Robustness sample (no microcaps, no utilities) |
+| Table | `results/tables/tab_top_decile.tex` | Top-decile portfolios, six-month returns |
+| Table | `results/tables/tab_annualized.tex` | Annualised portfolio performance |
 | Figure 1 | `results/figures/fig1_sample_split` | Modelling sample over time and temporal split |
 | Figure 2 | `results/figures/fig2_incremental_auc` | Incremental AUC of all comparisons, 95% CIs (main result) |
 | Figure 3 | `results/figures/fig3_monthly_auc` | Within-month AUC over the test period, monthly M3 − M2 difference |

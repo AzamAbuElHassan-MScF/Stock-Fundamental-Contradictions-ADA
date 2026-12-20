@@ -1,0 +1,20 @@
+\begin{table}[htbp]
+\centering
+\caption{Incremental mean within-month AUC with 95\% block-bootstrap confidence intervals.}
+\label{tab:incremental_auc}
+\begin{tabular}{lrrrc}
+\toprule
+Comparison & $\Delta$ AUC & Lower CI & Upper CI & Significant \\
+\midrule
+M2 -- M1 (logit, raw) & 0.00456 & 0.00139 & 0.00783 & Yes \\
+M2 -- M1 (boosting) & 0.00630 & 0.00238 & 0.01023 & Yes \\
+M3 -- M2 (logit, raw) & -0.00104 & -0.00497 & 0.00241 & No \\
+M3 -- M2 (boosting) & 0.00045 & -0.00051 & 0.00133 & No \\
+M3 -- M2 (logit, ranks) & 0.00011 & -0.00006 & 0.00031 & No \\
+M3 -- M2 (logit, non-linear) & -0.00020 & -0.00057 & 0.00016 & No \\
+Boosting -- logit raw (M3) & 0.00358 & 0.00170 & 0.00635 & Yes \\
+Boosting -- logit ranks (M3) & -0.00053 & -0.00309 & 0.00231 & No \\
+Boosting -- logit non-linear (M3) & 0.00089 & -0.00121 & 0.00323 & No \\
+\bottomrule
+\end{tabular}
+\end{table}
