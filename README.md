@@ -6,7 +6,7 @@ Semester project, Advanced Data Analytics, HEC Lausanne (UNIL), Autumn 2026.
 Author: Azam Abu El Hassan
 
 - **Paper:** [`paper/paper.pdf`](paper/paper.pdf)
-- **Video presentation (~15 min):**Video: [video/presentation.mov](video/presentation.mov) (download to watch)
+- **Video presentation (~15 min):** [video/presentation.mov](video/presentation.mov) (download to watch)
 
 ---
 
