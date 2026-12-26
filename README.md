@@ -37,7 +37,7 @@ The main metric is the **mean within-month AUC**: the AUC is computed in each fo
 2. **Contradictions add none.** This holds for every model and every test year. It also holds after excluding microcaps and utilities, where the only gain is a statistically significant but economically negligible +0.0006 for the rank logit.
 3. **There is no concentration where arbitrage is costly.** The incremental AUC of contradictions is zero among small and low-turnover firms.
 4. **The flexible model has no real advantage.** Gradient boosting beats a logit on raw features, but the gap closes once the fundamentals are rank-transformed. Partial dependence plots show what boosting captures: a hump-shaped effect of sales growth, and loss thresholds in profitability and cash generation.
-5. **Economically, contradictions add nothing either.** Equal-weighted top-decile portfolios earn about 6.8% a year, against −1.1% for the equal-weighted universe (August 2021 to July 2025). These portfolios are built from overlapping six-month cohorts and returns are net of size-dependent trading costs. The market-only model already delivers this spread, and contradictions add nothing. The spread mostly reflects a tilt towards large, low-volatility firms and is not risk-adjusted.
+5. **Economically, contradictions add nothing either.** Equal-weighted top-decile portfolios earn about 6.8% a year, against −1.1% for the equal-weighted universe (August 2021 to July 2025). These portfolios are built from overlapping six-month cohorts and returns are net of size-dependent trading costs. The market-only model already delivers this spread, and contradictions add nothing. The spread plausibly reflects a tilt towards large, low-volatility firms and is not risk-adjusted.
 
 ## Data and licence
 
@@ -80,8 +80,8 @@ The same extraction is also available as code. `notebooks/00_get_data.ipynb` con
 - **Algorithms:**
   - logistic regression, in three variants: raw features, cross-sectional ranks, and ranks plus non-linear terms
   - histogram gradient boosting
-- **Temporal split:** train on 1991-04 to 2015-06, validate on 2016-01 to 2020-06, test on 2021-01 to 2025-06.
-  - A six-month embargo separates each period, because the six-month targets overlap.
+- **Temporal split:** train on 1991-04 to 2015-06, validate on 2016-02 to 2020-06, test on 2021-02 to 2025-06.
+  - An embargo of at least six months separates each period, because the six-month targets overlap.
   - Final models are refit on training + validation, and the test set is used once.
 - **Evaluation:**
   - mean within-month AUC, with block-bootstrap confidence intervals
